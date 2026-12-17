@@ -20,8 +20,8 @@ const links = order.map((id) => profile.social.find((s) => s.id === id)!).filter
   fullTitle={`${profile.name} · ${profile.role[locale]}`}
   description={t('meta.home')}
 >
-  <section class="max-w-prose" aria-labelledby="hero-name">
-    <div class="flex items-center gap-4">
+  <section class="mx-auto max-w-[42rem]" aria-labelledby="hero-name">
+    <div class="flex flex-wrap items-center justify-center gap-4">
       <img
         src={profile.portrait.src}
         width="64"
@@ -32,7 +32,7 @@ const links = order.map((id) => profile.social.find((s) => s.id === id)!).filter
       />
       <h1 id="hero-name" class="text-[2.375rem] font-semibold leading-[1.05] tracking-[-0.015em] text-ink sm:text-[2.75rem]">{profile.name}</h1>
     </div>
-    <p class="mt-4 text-small text-ink-2">
+    <p class="mt-4 text-center text-small text-ink-2">
       {profile.positions[locale].map((line, i) => <>{i > 0 && <br />}<span set:html={line} /></>)}
     </p>
 
@@ -40,10 +40,10 @@ const links = order.map((id) => profile.social.find((s) => s.id === id)!).filter
       {profile.intro[locale].map((paragraph) => <p set:html={paragraph} />)}
     </div>
 
-    <p class="mt-6 text-small leading-7 text-ink-3">
+    <p class="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-1 text-small leading-7 [&_a]:whitespace-nowrap">
       <a href={profile.cvPdf.short[locale]} class="link" target="_blank" rel="noopener noreferrer">{t('home.cvPdf')}</a>
       {links.map((s) => (
-        <> · <a href={s.href} class="link" {...(s.id === 'email' ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>{s.id === 'email' ? t('home.email') : s.label}</a></>
+        <a href={s.href} class="link" {...(s.id === 'email' ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>{s.id === 'email' ? t('home.email') : s.label}</a>
       ))}
     </p>
   </section>
