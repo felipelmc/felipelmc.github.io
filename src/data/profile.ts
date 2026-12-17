@@ -35,11 +35,11 @@ export const profile = {
   intro: {
     en: [
       `I earned my master’s in Political Science at IESP-UERJ in 2026. I also hold bachelor’s degrees in Data Science and Artificial Intelligence from ${a('https://emap.fgv.br/en', 'FGV EMAp')} and in Social Sciences from ${a('https://cpdoc.fgv.br/en', 'FGV CPDOC')}.`,
-      `I use statistical and computational methods to study elections, legislative behavior, public opinion and public policy. At IESP-UERJ, I conduct research with ${a('https://mape.org.br/', 'MAPE')}, ${a('https://www.lab-doxa.org.br/', 'DOXA')} and ${a('http://necon.iesp.uerj.br', 'NECON')}.`,
+      `I use statistical and computational methods to study elections, legislative behavior, public opinion and public policy. At IESP-UERJ, I work under the supervision of ${a('https://iesp.uerj.br/pesquisador/fernando-meireles/', 'Fernando Meireles')} and conduct research with ${a('https://mape.org.br/', 'MAPE')}, ${a('https://www.lab-doxa.org.br/', 'DOXA')} and ${a('http://necon.iesp.uerj.br', 'NECON')}.`,
     ],
     'pt-br': [
       `Concluí o mestrado em Ciência Política no IESP-UERJ em 2026. Sou bacharel em Ciência de Dados e Inteligência Artificial pela ${a('https://emap.fgv.br/', 'FGV EMAp')} e em Ciências Sociais pela ${a('https://cpdoc.fgv.br/', 'FGV CPDOC')}.`,
-      `Uso métodos estatísticos e computacionais para estudar eleições, comportamento legislativo, opinião pública e políticas públicas. No IESP-UERJ, faço pesquisa no ${a('https://mape.org.br/', 'MAPE')}, no ${a('https://www.lab-doxa.org.br/', 'DOXA')} e no ${a('http://necon.iesp.uerj.br', 'NECON')}.`,
+      `Uso métodos estatísticos e computacionais para estudar eleições, comportamento legislativo, opinião pública e políticas públicas. No IESP-UERJ, trabalho sob a orientação de ${a('https://iesp.uerj.br/pesquisador/fernando-meireles/', 'Fernando Meireles')} e faço pesquisa no ${a('https://mape.org.br/', 'MAPE')}, no ${a('https://www.lab-doxa.org.br/', 'DOXA')} e no ${a('http://necon.iesp.uerj.br', 'NECON')}.`,
     ],
   } as L<string[]>,
 
