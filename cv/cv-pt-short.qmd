@@ -1,11 +1,11 @@
 ---
 title: "Felipe Marques Esteves Lamarca"
 lang: pt-BR
-kicker: "Currículo resumido · novembro de 2026"
+kicker: "Currículo resumido · dezembro de 2026"
 ---
 
 ::: position
-Mestrando em Ciência Política, IESP-UERJ \cvsep Cientista de dados, AtlasIntel
+Doutorando em Ciência Política, IESP-UERJ \cvsep Cientista de dados, AtlasIntel
 :::
 
 ::: contact
@@ -60,7 +60,11 @@ Conduzi e analisei surveys sobre políticas públicas e segurança urbana.
 
 # Formação Acadêmica
 
-### Instituto de Estudos Sociais e Políticos, IESP-UERJ [03/2025 -- Presente]{.date}
+### IESP-UERJ [Presente]{.date}
+
+Doutorado em Ciência Política · 2º lugar na seleção
+
+### Instituto de Estudos Sociais e Políticos, IESP-UERJ [03/2025 -- 12/2026]{.date}
 
 Mestrado, Ciência Política\
 Dissertação: *Preferências políticas em proposições legislativas: evidências da Câmara dos Deputados, 1988–2026* \cvsep Orientador: [Fernando Meireles, Ph.D.](https://iesp.uerj.br/pesquisador/fernando-meireles/)

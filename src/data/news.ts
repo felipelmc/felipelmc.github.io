@@ -14,14 +14,22 @@ export interface NewsItem {
 
 export const news: NewsItem[] = [
   {
+    date: '2026-12-16',
+    label: { en: 'Dec 2026', 'pt-br': 'dez 2026' },
+    text: {
+      en: 'I was admitted to the Ph.D. program in Political Science at IESP-UERJ, ranking second in the selection process.',
+      'pt-br': 'Fui aprovado em 2º lugar na seleção para o doutorado em Ciência Política do IESP-UERJ.',
+    },
+    href: '/cv',
+  },
+  {
     date: '2026-12-03',
     label: { en: '3 Dec 2026', 'pt-br': '3 dez 2026' },
     text: {
-      en: 'I will defend my M.A. dissertation, “Political preferences in legislative proposals: evidence from the Brazilian Chamber of Deputies, 1988–2026”, at IESP-UERJ on 3 December. Committee: Fernando Meireles (advisor), Fabiano Santos, Cesar Zucco and Mauricio Izumi.',
-      'pt-br': 'Defendo minha dissertação de mestrado, “Preferências políticas em proposições legislativas: evidências da Câmara dos Deputados, 1988–2026”, no IESP-UERJ, em 3 de dezembro. Banca: Fernando Meireles (orientador), Fabiano Santos, Cesar Zucco e Mauricio Izumi.',
+      en: 'I defended my M.A. dissertation, “Political preferences in legislative proposals: evidence from the Brazilian Chamber of Deputies, 1988–2026”, at IESP-UERJ. Committee: Fernando Meireles (advisor), Fabiano Santos, Cesar Zucco and Mauricio Izumi.',
+      'pt-br': 'Defendi minha dissertação de mestrado, “Preferências políticas em proposições legislativas: evidências da Câmara dos Deputados, 1988–2026”, no IESP-UERJ. Banca: Fernando Meireles (orientador), Fabiano Santos, Cesar Zucco e Mauricio Izumi.',
     },
     href: '/publications',
-    upcoming: true,
   },
   {
     date: '2026-11-11',

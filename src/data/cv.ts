@@ -8,7 +8,7 @@ const a = (href: string, text: string) =>
   `<a href="${href}" class="link" target="_blank" rel="noopener noreferrer">${text}</a>`;
 
 export const cv: Cv = {
-  lastUpdated: { en: 'Last updated: November 2026', 'pt-br': 'Atualizado em novembro de 2026' },
+  lastUpdated: { en: 'Last updated: December 2026', 'pt-br': 'Atualizado em dezembro de 2026' },
 
   summary: {
     en: "Data scientist and social scientist. I apply statistical and computational methods to opinion polls, elections, legislative behavior and public policy evaluation, primarily in R and Python. I currently calibrate election polls in several countries at AtlasIntel and coordinate the quantitative analysis of a project on cooperatives and deforestation in Acre. In 2026, I also took part in a systematic review of public security policies for Brazil's Ministry of Justice.",
@@ -17,7 +17,12 @@ export const cv: Cv = {
 
   education: [
     {
-      when: { en: '2025–present', 'pt-br': '2025–atual' },
+      when: { en: 'Present', 'pt-br': 'Atual' },
+      html: { en: 'Ph.D. in Political Science', 'pt-br': 'Doutorado em Ciência Política' },
+      subHtml: { en: 'IESP-UERJ · Ranked second in admissions', 'pt-br': 'IESP-UERJ · 2º lugar na seleção' },
+    },
+    {
+      when: '2025–2026',
       html: { en: 'M.A. in Political Science', 'pt-br': 'Mestrado em Ciência Política' },
       subHtml: {
         en: `${a('https://iesp.uerj.br/en/', 'Institute of Social and Political Studies')} (IESP-UERJ) · Advisor: ${a('https://iesp.uerj.br/pesquisador/fernando-meireles/', 'Fernando Meireles, Ph.D.')}`,

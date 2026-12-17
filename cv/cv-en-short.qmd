@@ -1,11 +1,11 @@
 ---
 title: "Felipe Marques Esteves Lamarca"
 lang: en
-kicker: "Curriculum vitae (short) · November 2026"
+kicker: "Curriculum vitae (short) · December 2026"
 ---
 
 ::: position
-M.A. student in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
+Ph.D. student in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
 :::
 
 ::: contact
@@ -60,7 +60,11 @@ Ran and analyzed surveys on public policy and urban security.
 
 # Education
 
-### Institute of Social and Political Studies, IESP-UERJ [03/2025 -- Present]{.date}
+### IESP-UERJ [Present]{.date}
+
+Ph.D. in Political Science · Ranked second in admissions
+
+### Institute of Social and Political Studies, IESP-UERJ [03/2025 -- 12/2026]{.date}
 
 M.A., Political Science\
 Dissertation: *Political preferences in legislative proposals: evidence from the Brazilian Chamber of Deputies, 1988–2026* \cvsep Advisor: [Fernando Meireles, Ph.D.](https://iesp.uerj.br/pesquisador/fernando-meireles/)

@@ -17,19 +17,10 @@ export const publications: Publication[] = [
       en: 'A new way of measuring the preferences of legislators, from contextual embeddings of the justifications of more than 100,000 bills introduced in the Chamber of Deputies since 1988.',
       'pt-br': 'Uma nova forma de medir as preferências dos deputados, a partir de embeddings contextuais das justificações de mais de 100 mil proposições apresentadas na Câmara dos Deputados desde 1988.',
     },
-    // The map of the bills with one theme (health) in blue, drawn by scripts/build-mapa.py.
-    figure: {
-      width: 1600,
-      height: 1561,
-      alt: {
-        en: 'Map in which each dot is a bill introduced in the Chamber of Deputies since 1988, placed by the text of its justification; the health bills, in blue, gather in one region',
-        'pt-br': 'Mapa em que cada ponto é uma proposição apresentada na Câmara dos Deputados desde 1988, posicionada pelo texto da sua justificação; as de saúde, em azul, se concentram em uma região',
-      },
-    },
     // Title, abstract and committee as in the thesis (BR-Congress-Preferences, reports/thesis/thesis.qmd).
     note: {
-      en: 'M.A. dissertation, IESP-UERJ. Advisor: Fernando Meireles. Defense on 3 December 2026. Committee: Fabiano Santos (IESP-UERJ), Cesar Zucco (Columbia University) and Mauricio Izumi (UFES).',
-      'pt-br': 'Dissertação de mestrado, IESP-UERJ. Orientador: Fernando Meireles. Defesa em 3 de dezembro de 2026. Banca: Fabiano Santos (IESP-UERJ), Cesar Zucco (Columbia University) e Mauricio Izumi (UFES).',
+      en: 'M.A. dissertation, IESP-UERJ. Advisor: Fernando Meireles. Defended on 3 December 2026. Committee: Fabiano Santos (IESP-UERJ), Cesar Zucco (Columbia University) and Mauricio Izumi (UFES).',
+      'pt-br': 'Dissertação de mestrado, IESP-UERJ. Orientador: Fernando Meireles. Defendida em 3 de dezembro de 2026. Banca: Fabiano Santos (IESP-UERJ), Cesar Zucco (Columbia University) e Mauricio Izumi (UFES).',
     },
     abstract: {
       en: 'The preferences of legislators are central to several areas of political science, from spatial models of legislative politics to the study of policymaking, executive–legislative relations and polarization. The two usual sources have known limits: roll-call votes often capture the division between government and opposition more than ideology, as in Brazil, and elite surveys are costly and usually anonymous, so that they place parties and not individual legislators. In this dissertation, we propose and test a new strategy for measuring preferences, based on contextual embeddings of the justifications of bills, which in Brazil any deputy may introduce individually, without depending on party leaders. We build an original corpus with the full texts of more than 100,000 bills introduced in the Brazilian Chamber of Deputies since 1988, covering the whole democratic period. Deputies and parties are compared through operations on the vectors of their bills, and the estimates are set against roll-call votes and the Brazilian Legislative Survey. A series of tests shows the usefulness of the measure: it yields estimates of party cohesion that agree with what the literature expects, carries signs of ideology, and does not reproduce the division between government and opposition that organizes the votes. The dissertation thus contributes an original corpus, which allows a series of estimates about Brazilian deputies to be computed and opens an agenda of research, such as the study of polarization over time, of the cohesion of parties across the whole period and of how the characteristics of deputies relate to their preferences.',

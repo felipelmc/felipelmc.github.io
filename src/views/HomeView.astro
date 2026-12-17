@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import MapaProposicoes from '../components/MapaProposicoes.astro';
 import NewsList from '../components/NewsList.astro';
 import { profile } from '../data/profile';
 import type { Locale } from '../data/types';
@@ -21,39 +20,33 @@ const links = order.map((id) => profile.social.find((s) => s.id === id)!).filter
   fullTitle={`${profile.name} · ${profile.role[locale]}`}
   description={t('meta.home')}
 >
-  <!-- One screen: who he is, in running prose, and the map of bills from the
-       dissertation beside it. Everything else is in the menu. -->
-  <div class="grid items-start gap-x-16 gap-y-10 lg:grid-cols-[minmax(0,23rem)_minmax(0,1fr)]">
-    <section aria-labelledby="hero-name">
-      <div class="flex items-center gap-4">
-        <img
-          src={profile.portrait.src}
-          width="64"
-          height="64"
-          alt=""
-          fetchpriority="high"
-          class="h-16 w-16 shrink-0 rounded-full object-cover"
-        />
-        <h1 id="hero-name" class="text-[2.375rem] font-semibold leading-[1.05] tracking-[-0.015em] text-ink sm:text-[2.75rem]">{profile.name}</h1>
-      </div>
-      <p class="mt-4 text-small text-ink-2">
-        {profile.positions[locale].map((line, i) => <>{i > 0 && <br />}<span set:html={line} /></>)}
-      </p>
+  <section class="max-w-prose" aria-labelledby="hero-name">
+    <div class="flex items-center gap-4">
+      <img
+        src={profile.portrait.src}
+        width="64"
+        height="64"
+        alt=""
+        fetchpriority="high"
+        class="h-16 w-16 shrink-0 rounded-full object-cover"
+      />
+      <h1 id="hero-name" class="text-[2.375rem] font-semibold leading-[1.05] tracking-[-0.015em] text-ink sm:text-[2.75rem]">{profile.name}</h1>
+    </div>
+    <p class="mt-4 text-small text-ink-2">
+      {profile.positions[locale].map((line, i) => <>{i > 0 && <br />}<span set:html={line} /></>)}
+    </p>
 
-      <div class="mt-6 space-y-4 text-ink text-pretty">
-        {profile.intro[locale].map((paragraph) => <p set:html={paragraph} />)}
-      </div>
+    <div class="mt-6 space-y-4 text-ink text-pretty">
+      {profile.intro[locale].map((paragraph) => <p set:html={paragraph} />)}
+    </div>
 
-      <p class="mt-6 text-small leading-7 text-ink-3">
-        <a href={profile.cvPdf.short[locale]} class="link" target="_blank" rel="noopener noreferrer">{t('home.cvPdf')}</a>
-        {links.map((s) => (
-          <> · <a href={s.href} class="link" {...(s.id === 'email' ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>{s.id === 'email' ? t('home.email') : s.label}</a></>
-        ))}
-      </p>
-    </section>
-
-    <MapaProposicoes locale={locale} />
-  </div>
+    <p class="mt-6 text-small leading-7 text-ink-3">
+      <a href={profile.cvPdf.short[locale]} class="link" target="_blank" rel="noopener noreferrer">{t('home.cvPdf')}</a>
+      {links.map((s) => (
+        <> · <a href={s.href} class="link" {...(s.id === 'email' ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>{s.id === 'email' ? t('home.email') : s.label}</a></>
+      ))}
+    </p>
+  </section>
 
   <section class="mt-10 border-t border-ink pt-5 sm:mt-12" aria-labelledby="home-news">
     <div class="mb-4 flex items-baseline justify-between gap-4">
