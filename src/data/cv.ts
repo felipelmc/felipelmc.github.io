@@ -17,11 +17,6 @@ export const cv: Cv = {
 
   education: [
     {
-      when: { en: 'Present', 'pt-br': 'Atual' },
-      html: { en: 'Ph.D. in Political Science', 'pt-br': 'Doutorado em Ciência Política' },
-      subHtml: { en: 'IESP-UERJ · Ranked second in admissions', 'pt-br': 'IESP-UERJ · 2º lugar na seleção' },
-    },
-    {
       when: '2025–2026',
       html: { en: 'M.A. in Political Science', 'pt-br': 'Mestrado em Ciência Política' },
       subHtml: {
@@ -282,7 +277,7 @@ export const cv: Cv = {
   // Order and FAPERJ/Pensando o Direito text follow the PDF; the other rows keep the site's phrasing.
   scholarships: [
     {
-      when: '2026–2027',
+      when: '2026',
       html: {
         en: 'Graduate fellowship, Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ Nota 10), awarded for performance in the first year of the M.A. programme at IESP-UERJ.',
         'pt-br': 'Bolsa de pós-graduação FAPERJ Nota 10, concedida por desempenho no primeiro ano do mestrado no IESP-UERJ.',
@@ -328,6 +323,13 @@ export const cv: Cv = {
   ],
 
   distinctions: [
+    {
+      when: '2026',
+      html: {
+        en: 'Ranked second in admissions to the Political Science Ph.D. program at IESP-UERJ for 2027 entry.',
+        'pt-br': 'Aprovação em 2º lugar no doutorado em Ciência Política do IESP-UERJ, com ingresso em 2027.',
+      },
+    },
     {
       when: '2026',
       html: {

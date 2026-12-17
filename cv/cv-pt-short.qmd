@@ -5,7 +5,7 @@ kicker: "Currículo resumido · dezembro de 2026"
 ---
 
 ::: position
-Doutorando em Ciência Política, IESP-UERJ \cvsep Cientista de dados, AtlasIntel
+Mestre em Ciência Política, IESP-UERJ \cvsep Cientista de dados, AtlasIntel
 :::
 
 ::: contact
@@ -60,10 +60,6 @@ Conduzi e analisei surveys sobre políticas públicas e segurança urbana.
 
 # Formação Acadêmica
 
-### IESP-UERJ [Presente]{.date}
-
-Doutorado em Ciência Política · 2º lugar na seleção
-
 ### Instituto de Estudos Sociais e Políticos, IESP-UERJ [03/2025 -- 12/2026]{.date}
 
 Mestrado, Ciência Política\
@@ -108,9 +104,13 @@ Minicursos de pós-graduação sobre machine learning, deep learning, text-as-da
 
 # Bolsas e Prêmios
 
-2026--2027
+2026
 
 :   Bolsa de pós-graduação FAPERJ Nota 10, concedida por desempenho no primeiro ano do mestrado no IESP-UERJ.
+
+2026
+
+:   Aprovação em 2º lugar no doutorado em Ciência Política do IESP-UERJ, com ingresso em 2027.
 
 2026
 

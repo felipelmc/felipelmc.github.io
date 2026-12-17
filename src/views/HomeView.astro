@@ -32,7 +32,7 @@ const links = order.map((id) => profile.social.find((s) => s.id === id)!).filter
       />
       <h1 id="hero-name" class="text-[2.375rem] font-semibold leading-[1.05] tracking-[-0.015em] text-ink sm:text-[2.75rem]">{profile.name}</h1>
     </div>
-    <p class="mt-4 text-center text-small text-ink-2">
+    <p class="mt-4 text-balance text-center text-small text-ink-2 [&_a]:whitespace-nowrap">
       {profile.positions[locale].map((line, i) => <>{i > 0 && <br />}<span set:html={line} /></>)}
     </p>
 

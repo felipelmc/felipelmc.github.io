@@ -5,7 +5,7 @@ kicker: "Curriculum vitae (short) · December 2026"
 ---
 
 ::: position
-Ph.D. student in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
+M.A. in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
 :::
 
 ::: contact
@@ -60,10 +60,6 @@ Ran and analyzed surveys on public policy and urban security.
 
 # Education
 
-### IESP-UERJ [Present]{.date}
-
-Ph.D. in Political Science · Ranked second in admissions
-
 ### Institute of Social and Political Studies, IESP-UERJ [03/2025 -- 12/2026]{.date}
 
 M.A., Political Science\
@@ -108,9 +104,13 @@ Graduate short courses on machine learning, deep learning, text-as-data, and AI 
 
 # Fellowships and Awards
 
-2026--2027
+2026
 
 :   FAPERJ Nota 10 graduate fellowship, awarded for first-year performance in the M.A. at IESP-UERJ.
+
+2026
+
+:   Ranked second in admissions to the Political Science Ph.D. program at IESP-UERJ for 2027 entry.
 
 2026
 

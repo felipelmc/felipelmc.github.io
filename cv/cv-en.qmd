@@ -5,7 +5,7 @@ kicker: "Curriculum vitae · December 2026"
 ---
 
 ::: position
-Ph.D. student in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
+M.A. in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
 :::
 
 ::: contact
@@ -19,10 +19,6 @@ Ph.D. student in Political Science, IESP-UERJ \cvsep Data Scientist, AtlasIntel
 :::
 
 # Education
-
-### IESP-UERJ [Present]{.date}
-
-Ph.D. in Political Science · Ranked second in admissions
 
 ### Institute of Social and Political Studies, IESP-UERJ [03/2025 -- 12/2026]{.date}
 
@@ -215,9 +211,13 @@ Dec 2024
 
 ## Fellowships and grants
 
-2026--2027
+2026
 
 :   FAPERJ Nota 10 graduate fellowship, Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro, awarded for first-year performance in the M.A. at IESP-UERJ.
+
+2026
+
+:   Ranked second in admissions to the Political Science Ph.D. program at IESP-UERJ for 2027 entry.
 
 2026
 

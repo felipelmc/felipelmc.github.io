@@ -22,11 +22,11 @@ export const profile = {
   /** The two lines under the name on the home page: what he is now, and where. */
   positions: {
     en: [
-      `Ph.D. student in Political Science, ${a('https://iesp.uerj.br/en/', 'IESP-UERJ')}`,
+      `Admitted to the Ph.D. program in Political Science at ${a('https://iesp.uerj.br/en/', 'IESP-UERJ')} (2027 entry)`,
       `Data scientist, ${a('https://atlasintel.org/', 'AtlasIntel')}`,
     ],
     'pt-br': [
-      `Doutorando em Ciência Política, ${a('https://iesp.uerj.br/', 'IESP-UERJ')}`,
+      `Aprovado no doutorado em Ciência Política do ${a('https://iesp.uerj.br/', 'IESP-UERJ')} (ingresso em 2027)`,
       `Cientista de dados, ${a('https://atlasintel.org/', 'AtlasIntel')}`,
     ],
   } as L<string[]>,

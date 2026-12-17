@@ -17,8 +17,8 @@ export const news: NewsItem[] = [
     date: '2026-12-16',
     label: { en: 'Dec 2026', 'pt-br': 'dez 2026' },
     text: {
-      en: 'I was admitted to the Ph.D. program in Political Science at IESP-UERJ, ranking second in the selection process.',
-      'pt-br': 'Fui aprovado em 2º lugar na seleção para o doutorado em Ciência Política do IESP-UERJ.',
+      en: 'I was admitted to the Ph.D. program in Political Science at IESP-UERJ for 2027 entry, ranking second in the selection process.',
+      'pt-br': 'Fui aprovado em 2º lugar na seleção para o doutorado em Ciência Política do IESP-UERJ, com ingresso em 2027.',
     },
     href: '/cv',
   },
